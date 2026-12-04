@@ -3508,5 +3508,65 @@
         "strip": 1
       }
     }
+  },
+  "26.14.0": {
+    "linux": {
+      "amd64": {
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz",
+        "checksum": "sha256:a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c",
+        "size": 0,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz",
+        "checksum": "sha256:206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7",
+        "size": 0,
+        "strip": 1
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz",
+        "checksum": "sha256:beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8",
+        "size": 0,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz",
+        "checksum": "sha256:1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe",
+        "size": 0,
+        "strip": 1
+      }
+    }
+  },
+  "24.23.0": {
+    "linux": {
+      "amd64": {
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz",
+        "checksum": "sha256:87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+        "size": 0,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz",
+        "checksum": "sha256:bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd",
+        "size": 0,
+        "strip": 1
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-x64.tar.gz",
+        "checksum": "sha256:fea7684ed898b204119a840a8283e7062eb61c5a185c1965996d2ebfc36ef666",
+        "size": 0,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-darwin-arm64.tar.gz",
+        "checksum": "sha256:fceeebf57c1f4f18aa6aa92114e60e3a55fa8a31210fffac52a2886b24a957c6",
+        "size": 0,
+        "strip": 1
+      }
+    }
   }
 }

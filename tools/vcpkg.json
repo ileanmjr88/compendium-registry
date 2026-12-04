@@ -862,5 +862,35 @@
         "strip": 0
       }
     }
+  },
+  "2026-11-30": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/microsoft/vcpkg-tool/releases/download/2026-11-30/vcpkg-glibc",
+        "checksum": "sha256:3a5511d35669995261b4e9befe2a947d0f30633b5cd7f316cdbe27d21aff7d81",
+        "size": 8642896,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/microsoft/vcpkg-tool/releases/download/2026-11-30/vcpkg-glibc-arm64",
+        "checksum": "sha256:c94e9b3b1b7cc539da60a762c4e0a015d7154e6e4bf8ffe667d4bdea58e20911",
+        "size": 8371680,
+        "strip": 0
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/microsoft/vcpkg-tool/releases/download/2026-11-30/vcpkg-macos",
+        "checksum": "sha256:12937c49856d2be825c337cecb39f853d544a9263a3b8b511fe7e38911dacaeb",
+        "size": 12477728,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/microsoft/vcpkg-tool/releases/download/2026-11-30/vcpkg-macos",
+        "checksum": "sha256:12937c49856d2be825c337cecb39f853d544a9263a3b8b511fe7e38911dacaeb",
+        "size": 12477728,
+        "strip": 0
+      }
+    }
   }
 }

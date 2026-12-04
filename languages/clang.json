@@ -828,5 +828,24 @@
         "strip": 1
       }
     }
+  },
+  "23.1.7": {
+    "depends": {
+      "python": "3.14"
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-X64.tar.xz",
+        "checksum": "sha256:18d3b71c62d87d2593e10fb8043b2c7484f3467fd2628c0055ff4629bfe48d78",
+        "size": 2014889512,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-ARM64.tar.xz",
+        "checksum": "sha256:66cef051e42dd9b131130495079886549a51c6c03766636a7ec3d505c04ff153",
+        "size": 1828196644,
+        "strip": 1
+      }
+    }
   }
 }

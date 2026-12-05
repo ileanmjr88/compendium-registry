@@ -822,5 +822,35 @@
         "strip": 1
       }
     }
+  },
+  "4.14.4": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-glibc.tar.gz",
+        "checksum": "sha256:239cfd2344a3de92629c7a517fea55f6d81f72bfcfae16075e6415628a57202a",
+        "size": 1824244,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-glibc.tar.gz",
+        "checksum": "sha256:03e7145f444b74be668ab85b71810ab8b561fb48f12aa2e7703b090d2f3aed00",
+        "size": 1772627,
+        "strip": 1
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-darwin.tar.gz",
+        "checksum": "sha256:de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72",
+        "size": 2249858,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-darwin.tar.gz",
+        "checksum": "sha256:de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72",
+        "size": 2249858,
+        "strip": 1
+      }
+    }
   }
 }

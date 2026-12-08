@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -65,8 +65,8 @@
       "file": "tools/golangci-lint.json"
     },
     "goreleaser": {
-      "latest": "2.20.4",
-      "versions": 37,
+      "latest": "2.20.5",
+      "versions": 38,
       "file": "tools/goreleaser.json"
     },
     "m4": {
@@ -105,8 +105,8 @@
       "file": "tools/ruff.json"
     },
     "uv": {
-      "latest": "0.13.12",
-      "versions": 95,
+      "latest": "0.13.13",
+      "versions": 96,
       "file": "tools/uv.json"
     },
     "vcpkg": {

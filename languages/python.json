@@ -958,5 +958,65 @@
         "strip": 1
       }
     }
+  },
+  "3.14.11": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+        "checksum": "sha256:042d35ca441d37afc253fd45f4fd73304b76f37f7d94029d6d40811ba0fee144",
+        "size": 67603708,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+        "checksum": "sha256:93cecc99506d9eea155aa4aa9e960209d5e68166ee5b39a128a4739514b5c7a1",
+        "size": 52365075,
+        "strip": 1
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-x86_64-apple-darwin-install_only.tar.gz",
+        "checksum": "sha256:d9f7f03fe88927dea375902fe779130140fefe5d4dcdf65cdc7875cc1268f0ac",
+        "size": 23701237,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-apple-darwin-install_only.tar.gz",
+        "checksum": "sha256:0833946de9b63740c246914fefeb32c2b9a1e990fee1d14ebb32bc2434b6d45c",
+        "size": 23853823,
+        "strip": 1
+      }
+    }
+  },
+  "3.15.3": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
+        "checksum": "sha256:aa9a9d591b566a524547a894752c152762b2d91dc02a3e0096a5d1fd9efa69d6",
+        "size": 72741857,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-aarch64-unknown-linux-gnu-install_only.tar.gz",
+        "checksum": "sha256:c35f99d7b67efd4d1c76d610f0d72752bcd42d6f00bf59d141b3118e0dc270f7",
+        "size": 55862489,
+        "strip": 1
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-x86_64-apple-darwin-install_only.tar.gz",
+        "checksum": "sha256:87cf3f994b41ba560481de1d1adc3be29d6787ba72ef72ed3728c8482836e7f4",
+        "size": 24799118,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3%2B20261208-aarch64-apple-darwin-install_only.tar.gz",
+        "checksum": "sha256:2e5873741d304c5fabb56083789af1888fd2a8320cc231ab4dbeb7a131b74253",
+        "size": 25021704,
+        "strip": 1
+      }
+    }
   }
 }

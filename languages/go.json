@@ -7618,5 +7618,65 @@
         "strip": 1
       }
     }
+  },
+  "1.27.5": {
+    "darwin": {
+      "amd64": {
+        "url": "https://go.dev/dl/go1.27.5.darwin-amd64.tar.gz",
+        "checksum": "sha256:830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597",
+        "size": 71849432,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://go.dev/dl/go1.27.5.darwin-arm64.tar.gz",
+        "checksum": "sha256:fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+        "size": 68324942,
+        "strip": 1
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz",
+        "checksum": "sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+        "size": 70771336,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://go.dev/dl/go1.27.5.linux-arm64.tar.gz",
+        "checksum": "sha256:6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+        "size": 67208130,
+        "strip": 1
+      }
+    }
+  },
+  "1.26.12": {
+    "darwin": {
+      "amd64": {
+        "url": "https://go.dev/dl/go1.26.12.darwin-amd64.tar.gz",
+        "checksum": "sha256:2fe7122cfcb50fd1e41e804402900c9ff142bd00aa9e4ffaa0de4f0340b0b5e6",
+        "size": 67991455,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://go.dev/dl/go1.26.12.darwin-arm64.tar.gz",
+        "checksum": "sha256:8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d",
+        "size": 64828905,
+        "strip": 1
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://go.dev/dl/go1.26.12.linux-amd64.tar.gz",
+        "checksum": "sha256:625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f",
+        "size": 67114759,
+        "strip": 1
+      },
+      "arm64": {
+        "url": "https://go.dev/dl/go1.26.12.linux-arm64.tar.gz",
+        "checksum": "sha256:f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428",
+        "size": 64002990,
+        "strip": 1
+      }
+    }
   }
 }

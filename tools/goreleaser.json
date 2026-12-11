@@ -1138,5 +1138,35 @@
         "strip": 0
       }
     }
+  },
+  "2.20.6": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Linux_x86_64.tar.gz",
+        "checksum": "sha256:73322553fcadde34cb79b8f889d97f08065d9eb33d54aa99a14500fd3c3def02",
+        "size": 29345410,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Linux_arm64.tar.gz",
+        "checksum": "sha256:c2186d626995175f51927d895e2a596dd2cf9da3be076349a39a20e7e0562b1b",
+        "size": 26381190,
+        "strip": 0
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Darwin_x86_64.tar.gz",
+        "checksum": "sha256:64c2561f29dd66931444e6ffbf83db00b64c7993ea03b9080c7840f94957a3e8",
+        "size": 30968695,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Darwin_arm64.tar.gz",
+        "checksum": "sha256:461c96edf8f158459abb0bdcbdbb1ee68e63fd1fc211081c6a30cd9005bb3fe7",
+        "size": 27935436,
+        "strip": 0
+      }
+    }
   }
 }

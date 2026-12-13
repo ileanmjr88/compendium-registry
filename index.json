@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -28,8 +28,8 @@
       "file": "languages/go.json"
     },
     "node": {
-      "latest": "26.14.0",
-      "versions": 119,
+      "latest": "26.15.0",
+      "versions": 122,
       "file": "languages/node.json"
     },
     "python": {
@@ -60,13 +60,13 @@
       "file": "tools/cmake.json"
     },
     "golangci-lint": {
-      "latest": "2.15.0",
-      "versions": 38,
+      "latest": "2.16.0",
+      "versions": 39,
       "file": "tools/golangci-lint.json"
     },
     "goreleaser": {
-      "latest": "2.20.5",
-      "versions": 38,
+      "latest": "2.20.6",
+      "versions": 39,
       "file": "tools/goreleaser.json"
     },
     "m4": {
@@ -90,8 +90,8 @@
       "file": "tools/pkg-config.json"
     },
     "pnpm": {
-      "latest": "10.34.9",
-      "versions": 25,
+      "latest": "10.34.10",
+      "versions": 26,
       "file": "tools/pnpm.json"
     },
     "realpath": {
@@ -100,13 +100,13 @@
       "file": "tools/realpath.json"
     },
     "ruff": {
-      "latest": "0.17.6",
-      "versions": 60,
+      "latest": "0.17.7",
+      "versions": 61,
       "file": "tools/ruff.json"
     },
     "uv": {
-      "latest": "0.13.13",
-      "versions": 96,
+      "latest": "0.13.14",
+      "versions": 97,
       "file": "tools/uv.json"
     },
     "vcpkg": {

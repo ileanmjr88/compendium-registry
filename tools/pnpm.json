@@ -748,5 +748,35 @@
         "strip": 0
       }
     }
+  },
+  "10.34.10": {
+    "linux": {
+      "amd64": {
+        "url": "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-linux-x64",
+        "checksum": "sha256:fceb713618a4251feabbdf397d0ff941a098096f04e4f83df244d8745d74b62c",
+        "size": 97487398,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-linux-arm64",
+        "checksum": "sha256:d43fbbc2fd991ce463a9aab6cbcb019fde864470779010f16b1acc660c8495b3",
+        "size": 92076262,
+        "strip": 0
+      }
+    },
+    "darwin": {
+      "amd64": {
+        "url": "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-macos-x64",
+        "checksum": "sha256:8586f4390410bd1bc36046930978c5819832a33228fa78e027afd2b9c79ca74e",
+        "size": 94452896,
+        "strip": 0
+      },
+      "arm64": {
+        "url": "https://github.com/pnpm/pnpm/releases/download/v10.34.10/pnpm-macos-arm64",
+        "checksum": "sha256:11534d174f4d5b5818ecebfd25b78018b8544388230d8acc367aa04bc083c737",
+        "size": 91257536,
+        "strip": 0
+      }
+    }
   }
 }

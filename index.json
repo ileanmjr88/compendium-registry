@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-16",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -13,8 +13,8 @@
       "file": "languages/arm-none-eabi-gcc.json"
     },
     "clang": {
-      "latest": "23.1.7",
-      "versions": 35,
+      "latest": "23.1.8",
+      "versions": 36,
       "file": "languages/clang.json"
     },
     "gcc": {
@@ -105,8 +105,8 @@
       "file": "tools/ruff.json"
     },
     "uv": {
-      "latest": "0.13.14",
-      "versions": 97,
+      "latest": "0.13.16",
+      "versions": 99,
       "file": "tools/uv.json"
     },
     "vcpkg": {

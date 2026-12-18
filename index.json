@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -28,8 +28,8 @@
       "file": "languages/go.json"
     },
     "node": {
-      "latest": "26.15.0",
-      "versions": 122,
+      "latest": "26.15.1",
+      "versions": 123,
       "file": "languages/node.json"
     },
     "python": {
@@ -100,13 +100,13 @@
       "file": "tools/realpath.json"
     },
     "ruff": {
-      "latest": "0.17.7",
-      "versions": 61,
+      "latest": "0.17.8",
+      "versions": 62,
       "file": "tools/ruff.json"
     },
     "uv": {
-      "latest": "0.13.16",
-      "versions": 99,
+      "latest": "0.14.0",
+      "versions": 101,
       "file": "tools/uv.json"
     },
     "vcpkg": {

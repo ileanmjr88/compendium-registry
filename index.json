@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -65,8 +65,8 @@
       "file": "tools/golangci-lint.json"
     },
     "goreleaser": {
-      "latest": "2.20.6",
-      "versions": 39,
+      "latest": "2.20.7",
+      "versions": 40,
       "file": "tools/goreleaser.json"
     },
     "m4": {

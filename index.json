@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-01",
   "languages": {
     "aarch64-none-elf-gcc": {
       "latest": "15.2.1-1.1",
@@ -90,8 +90,8 @@
       "file": "tools/pkg-config.json"
     },
     "pnpm": {
-      "latest": "10.34.10",
-      "versions": 26,
+      "latest": "10.34.11",
+      "versions": 27,
       "file": "tools/pnpm.json"
     },
     "realpath": {
